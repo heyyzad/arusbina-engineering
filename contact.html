@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Arusbina Engineering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700;800&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=4">
+<script src="https://unpkg.com/lucide@0.400.0/dist/umd/lucide.min.js"></script>
+</head>
+<body data-page="contact">
+<div id="header"></div>
+
+<main>
+<section><div class="wrap contact">
+  <div>
+    <div class="label">Contact</div>
+    <h1 style="font-size:clamp(40px,5vw,68px)">Tell us about your project.</h1>
+    <p class="lede" style="margin-top:22px">Send your single-line diagram, bill of quantities or tender specification. An engineer will reply with scope and lead time.</p>
+    <div class="cinfo">
+      <div><i data-lucide="phone"></i><span><small>Phone</small>03-0000 0000</span></div>
+      <div><i data-lucide="mail"></i><span><small>Email</small>hello@arusbina.example</span></div>
+      <div><i data-lucide="map-pin"></i><span><small>Head office</small>Rawang (sample address)<br><span class="mute">Selangor, Malaysia</span></span></div>
+      <div><i data-lucide="clock"></i><span><small>Office hours</small>Monday to Friday, 9.00 am to 6.00 pm (sample)</span></div>
+    </div>
+  </div>
+  <div>
+    <form id="rfq" novalidate>
+      <div class="f full"><span>What is your enquiry about?</span>
+        <div class="seg">
+          <label><input type="radio" name="t" checked><span>Quotation</span></label>
+          <label><input type="radio" name="t"><span>General</span></label>
+          <label><input type="radio" name="t"><span>Careers</span></label>
+        </div>
+      </div>
+      <label class="f">Name<input required autocomplete="name"><em>Please enter your name.</em></label>
+      <label class="f">Company<input autocomplete="organization"></label>
+      <label class="f">Email<input type="email" required autocomplete="email"><em>Please enter a valid email address.</em></label>
+      <label class="f">Phone<input type="tel" autocomplete="tel"></label>
+      <label class="f full">Project details<textarea required></textarea><em>Please describe what you need.</em></label>
+      <label class="drop full"><i data-lucide="paperclip"></i><span id="fname">Attach SLD, BQ or specification (PDF, DWG, XLSX)</span><input type="file" id="file" multiple hidden></label>
+      <div class="full"><button class="btn" type="submit">Send enquiry <i data-lucide="arrow-right"></i></button></div>
+    </form>
+    <div class="done" role="status"><i data-lucide="circle-check"></i><h3>Thank you. Your enquiry has been received.</h3><p class="mute" style="margin:12px 0 0">This is a concept site, so nothing was actually sent. On a real site, an engineer would reply within one working day.</p></div>
+  </div>
+</div></section>
+<iframe class="map" title="Map of Rawang, Selangor" loading="lazy" src="https://www.google.com/maps?q=Rawang,+Selangor&z=12&output=embed"></iframe>
+</main>
+
+<div id="footer"></div>
+<script src="site.js?v=4"></script>
+</body>
+</html>
