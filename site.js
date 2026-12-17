@@ -16,7 +16,7 @@ document.getElementById('header').outerHTML = `
 <header class="hd" id="hd">
   <div class="hd-top"><div class="wrap">
     <span class="l">A concept site for a made-up company. Every name, figure and number is a sample.</span>
-    <span class="r"><a href="contact.html">03-0000 0000</a><span class="lang"><button class="on">EN</button> / <button>BM</button></span></span>
+    <span class="r"><a href="contact.html">03-0000 0000</a></span>
   </div></div>
   <div class="hd-main"><div class="wrap">
     ${logo}
